@@ -1,12 +1,12 @@
 {
-  "version": "1.1.17",
-  "versionCode": 21,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.17/schematiX-1.1.17.apk",
-  "sha256": "c7c047e41c940f829e81851dd3bd4cded390c0d3e15b050064d0c0b1ebf0b740",
-  "size": 14559107,
+  "version": "1.1.18",
+  "versionCode": 22,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.18/schematiX-1.1.18.apk",
+  "sha256": "f2081ba3b54a6a18112929cac9ab389528d1b03b0711b65ae2a36109ea480678",
+  "size": 14559108,
   "notes": [
-    "Chat Live LAN en temps réel : une bulle dorée apparaît au-dessus de la bulle IA (et sur Android) dès qu'un Live est actif pour discuter avec les participants (badge de messages non lus, couleurs par participant).",
-    "Bulle IA déplacée tout en bas à gauche avec chat redimensionnable et connexion ultra-simplifiée (1 clic pour utiliser ton abonnement ChatGPT/Claude 20 € ou connecter Google Gemini gratuitement).",
-    "Nouveau tiroir Actions (•••) modernisé avec carte Live LAN + grille 2×2, et export HTML interactif entièrement refait à zéro (100 % lecture seule, fluide, recherche, inventaire, façade Switch interactive)."
+    "Bulle IA (étoile) et bulle Chat Live (dorée) bien placées en bas à droite ; le petit chat IA s'ouvre en bas à gauche (redimensionnable) sans chevauchement d'onglets.",
+    "Export HTML interactif corrigé : zones translucides, câbles visibles par-dessus les zones, icônes transparentes nettes identiques à schematiX.",
+    "Menu Actions (•••) unifié, centré et complet en mode Modifier comme en mode Consulter (carte Live LAN + grille 2×2)."
   ]
 }
