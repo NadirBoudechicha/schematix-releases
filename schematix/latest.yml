@@ -1,12 +1,12 @@
-version: 1.1.15
+version: 1.1.17
 files:
-  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.15/schematiX-1.1.15-Setup.exe
-    sha512: eQj2HFjfvzjyqa7jYxnZMuY5PmqoBzX2UJTfTms0aUhQ0nVNuA89LYr+KBCXZusMXcHsQ1MBMbQNO61qDViX7Q==
-    size: 145171662
-path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.15/schematiX-1.1.15-Setup.exe
-sha512: eQj2HFjfvzjyqa7jYxnZMuY5PmqoBzX2UJTfTms0aUhQ0nVNuA89LYr+KBCXZusMXcHsQ1MBMbQNO61qDViX7Q==
-releaseDate: '2026-11-30T14:40:18.602Z'
+  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.17/schematiX-1.1.17-Setup.exe
+    sha512: LuTWQL8VoPjcimKE5NgV0DiHYnqSICqyUM5zETHlI5LvvzXpFOh42mr4k1e3yM0x9EpXj04g6H5vnpsgXpWQZw==
+    size: 145175777
+path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.17/schematiX-1.1.17-Setup.exe
+sha512: LuTWQL8VoPjcimKE5NgV0DiHYnqSICqyUM5zETHlI5LvvzXpFOh42mr4k1e3yM0x9EpXj04g6H5vnpsgXpWQZw==
+releaseDate: '2026-11-30T16:05:46.395Z'
 releaseNotes: |-
-  - Correctif graphique urgent PC & Android : fin de l'écran gris sur téléphone et du dédoublement d'affichage au zoom sur PC.
-  - Nouveau chat IA flottant : petit logo IA en bas à droite ouvrant un chat compact en bas à gauche avec onglets colorés façon Google Chrome (ChatGPT, Claude, Gemini) et roue Paramètres intégrée.
-  - Fiche résumé automatique au survol d'un équipement (après ~1,2 s sur PC) affichant IP, VLAN, ports switch, règles pare-feu, SSIDs Wi-Fi et notes visibles.
+  - Chat Live LAN en temps réel : une bulle dorée apparaît au-dessus de la bulle IA (et sur Android) dès qu'un Live est actif pour discuter avec les participants (badge de messages non lus, couleurs par participant).
+  - Bulle IA déplacée tout en bas à gauche avec chat redimensionnable et connexion ultra-simplifiée (1 clic pour utiliser ton abonnement ChatGPT/Claude 20 € ou connecter Google Gemini gratuitement).
+  - Nouveau tiroir Actions (•••) modernisé avec carte Live LAN + grille 2×2, et export HTML interactif entièrement refait à zéro (100 % lecture seule, fluide, recherche, inventaire, façade Switch interactive).
