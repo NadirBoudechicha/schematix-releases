@@ -1,11 +1,12 @@
 {
-  "version": "1.1.13",
-  "versionCode": 17,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.13/schematiX-1.1.13.apk",
-  "sha256": "2a7ef826610f81ed20f79bbef350a6d79043855edf57bc72b91b912dd8aee382",
-  "size": 14538627,
+  "version": "1.1.14",
+  "versionCode": 18,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.14/schematiX-1.1.14.apk",
+  "sha256": "1e98edf27672b9458659c8233980149753891d6f42614aa55313d1338560d733",
+  "size": 14555011,
   "notes": [
-    "Nouveaux switchs HP / Aruba : toute la gamme HP 2530 (dont le 2530-48), Aruba 2540 et 2930F, avec leurs scripts ArubaOS-Switch.",
-    "Chaque modèle crée ses ports, jusqu’à 52, et signale une vitesse ou un PoE que le port ne prend pas en charge."
+    "Assistant IA Multi-Chats sur PC (Ctrl+K) : liez ChatGPT, Claude et Gemini/Antigravity en local chiffré (ou mode sans clé API), basculez par logo, lancez des audits ou un double avis, et générez vos schémas par commandes schematiX-DSL avec auto-placement et Ctrl+Z.",
+    "Live LAN Android corrigé (fin du blocage à la connexion + flux SSE stabilisé) et rendu graphique du canvas optimisé en GPU (pan/dézoom fluide sans scintillement).",
+    "Éditeur de zone modernisé, descriptions masquables partout (équipements, zones, flèches), détection temps réel des conflits IP, export Dossier technique (.md), borne Wi-Fi D-Link DAP-2230 et correctifs CLI."
   ]
 }
