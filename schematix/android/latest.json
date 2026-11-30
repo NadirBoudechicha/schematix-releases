@@ -1,12 +1,12 @@
 {
-  "version": "1.1.15",
-  "versionCode": 19,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.15/schematiX-1.1.15.apk",
-  "sha256": "4a2daf505b8b0ee0e7a0bda06e31ee3fa357ecb9a283876359ef42bae29a71ba",
-  "size": 14555011,
+  "version": "1.1.17",
+  "versionCode": 21,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.17/schematiX-1.1.17.apk",
+  "sha256": "c7c047e41c940f829e81851dd3bd4cded390c0d3e15b050064d0c0b1ebf0b740",
+  "size": 14559107,
   "notes": [
-    "Correctif graphique urgent PC & Android : fin de l'écran gris sur téléphone et du dédoublement d'affichage au zoom sur PC.",
-    "Nouveau chat IA flottant : petit logo IA en bas à droite ouvrant un chat compact en bas à gauche avec onglets colorés façon Google Chrome (ChatGPT, Claude, Gemini) et roue Paramètres intégrée.",
-    "Fiche résumé automatique au survol d'un équipement (après ~1,2 s sur PC) affichant IP, VLAN, ports switch, règles pare-feu, SSIDs Wi-Fi et notes visibles."
+    "Chat Live LAN en temps réel : une bulle dorée apparaît au-dessus de la bulle IA (et sur Android) dès qu'un Live est actif pour discuter avec les participants (badge de messages non lus, couleurs par participant).",
+    "Bulle IA déplacée tout en bas à gauche avec chat redimensionnable et connexion ultra-simplifiée (1 clic pour utiliser ton abonnement ChatGPT/Claude 20 € ou connecter Google Gemini gratuitement).",
+    "Nouveau tiroir Actions (•••) modernisé avec carte Live LAN + grille 2×2, et export HTML interactif entièrement refait à zéro (100 % lecture seule, fluide, recherche, inventaire, façade Switch interactive)."
   ]
 }
