@@ -1,11 +1,12 @@
-version: 1.1.13
+version: 1.1.14
 files:
-  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.13/schematiX-1.1.13-Setup.exe
-    sha512: bgorG7OfDGX6hg/A9vXgCXZwqlvu0q6wPKxxu7V+LUFhYQDWnoPNAbdlbdZglHlMGVRZy5hAdK2IwGubwQ7k9w==
-    size: 145147633
-path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.13/schematiX-1.1.13-Setup.exe
-sha512: bgorG7OfDGX6hg/A9vXgCXZwqlvu0q6wPKxxu7V+LUFhYQDWnoPNAbdlbdZglHlMGVRZy5hAdK2IwGubwQ7k9w==
-releaseDate: '2026-11-26T13:26:10.810Z'
+  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.14/schematiX-1.1.14-Setup.exe
+    sha512: GKMivcEZ0hUXAzzd/JHjvCddPB8zAANGsPC+K4pwm71QQpXfVuT4Xg9bQ1k3JUfuDW5zK1/By5GO/GB+o6d7ZA==
+    size: 145170722
+path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.14/schematiX-1.1.14-Setup.exe
+sha512: GKMivcEZ0hUXAzzd/JHjvCddPB8zAANGsPC+K4pwm71QQpXfVuT4Xg9bQ1k3JUfuDW5zK1/By5GO/GB+o6d7ZA==
+releaseDate: '2026-11-30T14:19:06.830Z'
 releaseNotes: |-
-  - Nouveaux switchs HP / Aruba : toute la gamme HP 2530 (dont le 2530-48), Aruba 2540 et 2930F, avec leurs scripts ArubaOS-Switch.
-  - Chaque modèle crée ses ports, jusqu’à 52, et signale une vitesse ou un PoE que le port ne prend pas en charge.
+  - Assistant IA Multi-Chats sur PC (Ctrl+K) : liez ChatGPT, Claude et Gemini/Antigravity en local chiffré (ou mode sans clé API), basculez par logo, lancez des audits ou un double avis, et générez vos schémas par commandes schematiX-DSL avec auto-placement et Ctrl+Z.
+  - Live LAN Android corrigé (fin du blocage à la connexion + flux SSE stabilisé) et rendu graphique du canvas optimisé en GPU (pan/dézoom fluide sans scintillement).
+  - Éditeur de zone modernisé, descriptions masquables partout (équipements, zones, flèches), détection temps réel des conflits IP, export Dossier technique (.md), borne Wi-Fi D-Link DAP-2230 et correctifs CLI.
