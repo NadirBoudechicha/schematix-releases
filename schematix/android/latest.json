@@ -1,12 +1,12 @@
 {
-  "version": "1.1.14",
-  "versionCode": 18,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.14/schematiX-1.1.14.apk",
-  "sha256": "1e98edf27672b9458659c8233980149753891d6f42614aa55313d1338560d733",
+  "version": "1.1.15",
+  "versionCode": 19,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.15/schematiX-1.1.15.apk",
+  "sha256": "4a2daf505b8b0ee0e7a0bda06e31ee3fa357ecb9a283876359ef42bae29a71ba",
   "size": 14555011,
   "notes": [
-    "Assistant IA Multi-Chats sur PC (Ctrl+K) : liez ChatGPT, Claude et Gemini/Antigravity en local chiffré (ou mode sans clé API), basculez par logo, lancez des audits ou un double avis, et générez vos schémas par commandes schematiX-DSL avec auto-placement et Ctrl+Z.",
-    "Live LAN Android corrigé (fin du blocage à la connexion + flux SSE stabilisé) et rendu graphique du canvas optimisé en GPU (pan/dézoom fluide sans scintillement).",
-    "Éditeur de zone modernisé, descriptions masquables partout (équipements, zones, flèches), détection temps réel des conflits IP, export Dossier technique (.md), borne Wi-Fi D-Link DAP-2230 et correctifs CLI."
+    "Correctif graphique urgent PC & Android : fin de l'écran gris sur téléphone et du dédoublement d'affichage au zoom sur PC.",
+    "Nouveau chat IA flottant : petit logo IA en bas à droite ouvrant un chat compact en bas à gauche avec onglets colorés façon Google Chrome (ChatGPT, Claude, Gemini) et roue Paramètres intégrée.",
+    "Fiche résumé automatique au survol d'un équipement (après ~1,2 s sur PC) affichant IP, VLAN, ports switch, règles pare-feu, SSIDs Wi-Fi et notes visibles."
   ]
 }
