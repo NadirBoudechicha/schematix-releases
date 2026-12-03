@@ -1,12 +1,11 @@
 {
-  "version": "1.1.19",
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.19/schematiX-1.1.19-Setup.exe",
-  "sha256": "7ee54a78c05d85c7331de8291f743ac79f6a28cb0d7d6d9733ef8b7f0aa99d2c",
-  "size": 145155165,
+  "version": "1.2.0",
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.0/schematiX-1.2.0-Setup.exe",
+  "sha256": "cdf8d76f1b6ec40932cd4def211df6b6c1d2c85902efcc8b8de551048c65d373",
+  "size": 145157609,
   "notes": [
-    "Le schéma garde le même zoom et le même cadrage en passant de Consulter à Modifier.",
-    "Le rendu est stabilisé pendant le zoom et les déplacements. Au survol, une seule fiche s’affiche et le texte reste dans son cadre.",
-    "L’assistant IA et les connexions aux fournisseurs ont été retirés. Le Chat Live LAN reste accessible pendant les partages."
+    "Le rendu Windows utilise un autre mode d’affichage pour limiter les traces d’images pendant le zoom, les déplacements et les changements de mode.",
+    "Les zones affichent leurs descriptions dans la même fiche de survol que les équipements."
   ],
-  "publishedAt": "2026-12-03T09:55:01.822Z"
+  "publishedAt": "2026-12-03T10:49:04.301Z"
 }
