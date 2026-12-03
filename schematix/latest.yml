@@ -1,12 +1,12 @@
-version: 1.1.18
+version: 1.1.19
 files:
-  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.18/schematiX-1.1.18-Setup.exe
-    sha512: PiSM1Sv7WcDux5zEEwphW1GPVO42wKDhqLTAwH4wx849MHJlIiU+sT+XSUQotxKFx5csbxWX/rkxQgspkVu0Zw==
-    size: 145174511
-path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.18/schematiX-1.1.18-Setup.exe
-sha512: PiSM1Sv7WcDux5zEEwphW1GPVO42wKDhqLTAwH4wx849MHJlIiU+sT+XSUQotxKFx5csbxWX/rkxQgspkVu0Zw==
-releaseDate: '2026-11-30T16:24:30.345Z'
+  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.19/schematiX-1.1.19-Setup.exe
+    sha512: tBnl7tYd4j3/4e3RNkeq/0a/pM0Mfk7UeyHd3zLVMcPN/VyQTaPOtN8sxbl9tEHzGdqj5y5Q+OqBqzR1g/fB+w==
+    size: 145155165
+path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.19/schematiX-1.1.19-Setup.exe
+sha512: tBnl7tYd4j3/4e3RNkeq/0a/pM0Mfk7UeyHd3zLVMcPN/VyQTaPOtN8sxbl9tEHzGdqj5y5Q+OqBqzR1g/fB+w==
+releaseDate: '2026-12-03T09:55:01.822Z'
 releaseNotes: |-
-  - Bulle IA (étoile) et bulle Chat Live (dorée) bien placées en bas à droite ; le petit chat IA s'ouvre en bas à gauche (redimensionnable) sans chevauchement d'onglets.
-  - Export HTML interactif corrigé : zones translucides, câbles visibles par-dessus les zones, icônes transparentes nettes identiques à schematiX.
-  - Menu Actions (•••) unifié, centré et complet en mode Modifier comme en mode Consulter (carte Live LAN + grille 2×2).
+  - Le schéma garde le même zoom et le même cadrage en passant de Consulter à Modifier.
+  - Le rendu est stabilisé pendant le zoom et les déplacements. Au survol, une seule fiche s’affiche et le texte reste dans son cadre.
+  - L’assistant IA et les connexions aux fournisseurs ont été retirés. Le Chat Live LAN reste accessible pendant les partages.
