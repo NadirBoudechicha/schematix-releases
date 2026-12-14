@@ -1,12 +1,11 @@
-version: 1.2.1
+version: 1.2.2
 files:
-  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.1/schematiX-1.2.1-Setup.exe
-    sha512: ht/ciYBrJv3ZuceyL9FZlhMY1oSmbNryPWT999NofGyrYsAdFcNblCiFs8cmB5mhrzhXDz5kV97N+7CYvIQ/Rw==
-    size: 145243430
-path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.1/schematiX-1.2.1-Setup.exe
-sha512: ht/ciYBrJv3ZuceyL9FZlhMY1oSmbNryPWT999NofGyrYsAdFcNblCiFs8cmB5mhrzhXDz5kV97N+7CYvIQ/Rw==
-releaseDate: '2026-12-14T13:44:28.005Z'
+  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2-Setup.exe
+    sha512: pb6iwNm6HsiuIWTWuzULv8AcJMoj1Jh44UxZTVdHnlR23IbeTOkdg1XkxJvKud9PCZWcVKl0onkYi+c8pRJ8Pg==
+    size: 145250252
+path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2-Setup.exe
+sha512: pb6iwNm6HsiuIWTWuzULv8AcJMoj1Jh44UxZTVdHnlR23IbeTOkdg1XkxJvKud9PCZWcVKl0onkYi+c8pRJ8Pg==
+releaseDate: '2026-12-14T14:20:27.323Z'
 releaseNotes: |-
-  - Le rendu Windows bascule en rendu logiciel pour éviter les traces d’images fantômes au survol et au déplacement.
-  - L’accès web exige désormais un mot de passe avec isolation des espaces et chargement sécurisé des images via l’API.
-  - Le partage Live LAN renforce la confidentialité (code requis, consultation sans mots de passe par défaut, Chat Live conservé) et les sauvegardes .reseau restaurent les styles manquants.
+  - Nouveau tableau de bord d’accueil dans l’application : statistiques de l’atelier, filtres/tri, vue grille ou liste et cartes modernisées.
+  - Nouveau site vitrine public schematiX sans accès administration ni connexion web, avec pages légales complètes (Mentions légales, RGPD, CGU et Licences Open Source).
