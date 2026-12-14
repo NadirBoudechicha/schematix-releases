@@ -1,11 +1,12 @@
 {
-  "version": "1.2.2",
-  "versionCode": 25,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2.apk",
-  "sha256": "2dedf49debbb92627dc45c7afb081d08b5342cfb873e6b74290b7f5f09b122cb",
-  "size": 14600163,
+  "version": "1.2.3",
+  "versionCode": 26,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.3/schematiX-1.2.3.apk",
+  "sha256": "d152ee0c9881c1382769e2b0db3e6be9cb0234c8d2548d991edcc267a62e9ccf",
+  "size": 14595901,
   "notes": [
-    "Nouveau tableau de bord d’accueil dans l’application : statistiques de l’atelier, filtres/tri, vue grille ou liste et cartes modernisées.",
-    "Nouveau site vitrine public schematiX sans accès administration ni connexion web, avec pages légales complètes (Mentions légales, RGPD, CGU et Licences Open Source)."
+    "Correction définitive des popups (Nouveau schéma, Supprimer, Mises à jour et Partage Live) désormais toujours centrées au premier plan.",
+    "Nouvel accueil de l’application plus sobre et lisible (une seule barre supérieure, vue grille ou liste, cartes épurées).",
+    "Installateur Windows personnalisé aux couleurs de schematiX et mise à jour des offres futures sur le site."
   ]
 }
