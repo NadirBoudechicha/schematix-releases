@@ -1,11 +1,12 @@
-version: 1.2.2
+version: 1.2.3
 files:
-  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2-Setup.exe
-    sha512: pb6iwNm6HsiuIWTWuzULv8AcJMoj1Jh44UxZTVdHnlR23IbeTOkdg1XkxJvKud9PCZWcVKl0onkYi+c8pRJ8Pg==
-    size: 145250252
-path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2-Setup.exe
-sha512: pb6iwNm6HsiuIWTWuzULv8AcJMoj1Jh44UxZTVdHnlR23IbeTOkdg1XkxJvKud9PCZWcVKl0onkYi+c8pRJ8Pg==
-releaseDate: '2026-12-14T14:20:27.323Z'
+  - url: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.3/schematiX-1.2.3-Setup.exe
+    sha512: CHoljbU5xWuKHbvw4Pv8kq77zd93qP6sOhYt+ffZBoXs0kHh+oIgcxnkPQ3DfBaZrod7gK1uR0K0PED2IkOMQw==
+    size: 145288771
+path: https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.3/schematiX-1.2.3-Setup.exe
+sha512: CHoljbU5xWuKHbvw4Pv8kq77zd93qP6sOhYt+ffZBoXs0kHh+oIgcxnkPQ3DfBaZrod7gK1uR0K0PED2IkOMQw==
+releaseDate: '2026-12-14T15:14:30.060Z'
 releaseNotes: |-
-  - Nouveau tableau de bord d’accueil dans l’application : statistiques de l’atelier, filtres/tri, vue grille ou liste et cartes modernisées.
-  - Nouveau site vitrine public schematiX sans accès administration ni connexion web, avec pages légales complètes (Mentions légales, RGPD, CGU et Licences Open Source).
+  - Correction définitive des popups (Nouveau schéma, Supprimer, Mises à jour et Partage Live) désormais toujours centrées au premier plan.
+  - Nouvel accueil de l’application plus sobre et lisible (une seule barre supérieure, vue grille ou liste, cartes épurées).
+  - Installateur Windows personnalisé aux couleurs de schematiX et mise à jour des offres futures sur le site.
