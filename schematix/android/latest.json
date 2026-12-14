@@ -1,12 +1,12 @@
 {
-  "version": "1.1.19",
-  "versionCode": 23,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.1.19/schematiX-1.1.19.apk",
-  "sha256": "6bb86ac96318362055366e8b1e481e7d8d0cebafdcce34d955a9dd37d78fb199",
-  "size": 14550915,
+  "version": "1.2.1",
+  "versionCode": 24,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.1/schematiX-1.2.1.apk",
+  "sha256": "0361d19fa3baf61b136dc009a7d9c10ae9bfd9483ac6f802b315adc4e1765b9c",
+  "size": 14596341,
   "notes": [
-    "Le schéma garde le même zoom et le même cadrage en passant de Consulter à Modifier.",
-    "Le rendu est stabilisé pendant le zoom et les déplacements. Au survol, une seule fiche s’affiche et le texte reste dans son cadre.",
-    "L’assistant IA et les connexions aux fournisseurs ont été retirés. Le Chat Live LAN reste accessible pendant les partages."
+    "Le rendu Windows bascule en rendu logiciel pour éviter les traces d’images fantômes au survol et au déplacement.",
+    "L’accès web exige désormais un mot de passe avec isolation des espaces et chargement sécurisé des images via l’API.",
+    "Le partage Live LAN renforce la confidentialité (code requis, consultation sans mots de passe par défaut, Chat Live conservé) et les sauvegardes .reseau restaurent les styles manquants."
   ]
 }
