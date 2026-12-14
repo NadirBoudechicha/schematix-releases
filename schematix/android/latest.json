@@ -1,12 +1,11 @@
 {
-  "version": "1.2.1",
-  "versionCode": 24,
-  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.1/schematiX-1.2.1.apk",
-  "sha256": "0361d19fa3baf61b136dc009a7d9c10ae9bfd9483ac6f802b315adc4e1765b9c",
-  "size": 14596341,
+  "version": "1.2.2",
+  "versionCode": 25,
+  "downloadUrl": "https://github.com/NadirBoudechicha/schematix-releases/releases/download/v1.2.2/schematiX-1.2.2.apk",
+  "sha256": "2dedf49debbb92627dc45c7afb081d08b5342cfb873e6b74290b7f5f09b122cb",
+  "size": 14600163,
   "notes": [
-    "Le rendu Windows bascule en rendu logiciel pour éviter les traces d’images fantômes au survol et au déplacement.",
-    "L’accès web exige désormais un mot de passe avec isolation des espaces et chargement sécurisé des images via l’API.",
-    "Le partage Live LAN renforce la confidentialité (code requis, consultation sans mots de passe par défaut, Chat Live conservé) et les sauvegardes .reseau restaurent les styles manquants."
+    "Nouveau tableau de bord d’accueil dans l’application : statistiques de l’atelier, filtres/tri, vue grille ou liste et cartes modernisées.",
+    "Nouveau site vitrine public schematiX sans accès administration ni connexion web, avec pages légales complètes (Mentions légales, RGPD, CGU et Licences Open Source)."
   ]
 }
